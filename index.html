@@ -3,24 +3,24 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Portfolio of a Data Science Student — projects, skills, and experience in machine learning, analytics, and data visualization." />
+  <meta name="description" content="Portfolio of a Data Science Student — projects in machine learning, analytics, and data visualization." />
   <title>Data Science Student | Portfolio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
   <!-- Navigation -->
   <header class="navbar" id="navbar">
     <nav class="nav-container">
-      <a href="#home" class="logo">DS<span class="logo-dot">.</span></a>
+      <a href="#home" class="brand">DS<span class="brand-dot">.</span></a>
       <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
         <span class="bar"></span>
         <span class="bar"></span>
         <span class="bar"></span>
       </button>
-      <ul class="nav-menu" id="navMenu">
+      <ul class="nav-links" id="navLinks">
         <li><a href="#home" class="nav-link active">Home</a></li>
         <li><a href="#about" class="nav-link">About</a></li>
         <li><a href="#projects" class="nav-link">Projects</a></li>
@@ -31,7 +31,7 @@
   </header>
 
   <!-- Hero -->
-  <section id="home" class="hero">
+  <section class="hero" id="home">
     <div class="hero-content">
       <p class="hero-eyebrow">Hello, I'm</p>
       <h1 class="hero-title">Data Science <span class="gradient-text">Student</span></h1>
@@ -49,11 +49,11 @@
         </div>
         <div class="stat">
           <span class="stat-number" data-target="8">0</span>
-          <span class="stat-label">Models Built</span>
+          <span class="stat-label">Datasets</span>
         </div>
         <div class="stat">
           <span class="stat-number" data-target="5">0</span>
-          <span class="stat-label">Datasets</span>
+          <span class="stat-label">Models</span>
         </div>
       </div>
     </div>
@@ -71,92 +71,154 @@
         <p class="chart-label">Model Accuracy</p>
       </div>
       <div class="floating-badge badge-1">📊 Analytics</div>
-      <div class="floating-badge badge-2">🤖 ML Models</div>
+      <div class="floating-badge badge-2">🤖 ML</div>
       <div class="floating-badge badge-3">🐍 Python</div>
     </div>
   </section>
 
   <!-- About -->
-  <section id="about" class="section">
+  <section class="section" id="about">
     <div class="container">
       <p class="section-eyebrow">About Me</p>
-      <h2 class="section-title">Passionate about <span class="gradient-text">data &amp; discovery</span></h2>
+      <h2 class="section-title">A curious mind for data</h2>
       <div class="about-grid">
         <div class="about-text">
           <p>
-            I'm a data science student who loves exploring datasets, building predictive models, and telling stories with data. My focus is on machine learning, statistical analysis, and data visualization.
+            I'm a passionate data science student focused on machine learning, statistical analysis, and
+            data storytelling. I love exploring complex datasets and building models that solve real-world
+            problems — from predicting customer churn to forecasting sales.
           </p>
           <p>
-            I enjoy the full pipeline — from cleaning messy data and feature engineering to training models and communicating results to non-technical audiences.
+            My toolkit includes Python, SQL, Pandas, scikit-learn, and modern visualization libraries.
+            I'm always learning, experimenting, and sharing what I discover.
           </p>
           <ul class="about-points">
-            <li>🎓 Pursuing a degree in Data Science</li>
-            <li>📈 Experienced with Python, pandas, and scikit-learn</li>
-            <li>🧠 Building end-to-end ML projects</li>
-            <li>📊 Creating interactive dashboards</li>
+            <li>🎓 B.Sc. in Data Science</li>
+            <li>📈 Experienced with real-world datasets</li>
+            <li>🧠 Strong foundation in statistics & ML</li>
           </ul>
         </div>
         <div class="about-card">
-          <div class="about-card-header">
-            <span class="avatar">DS</span>
-            <div>
-              <h3>Data Science Student</h3>
-              <p>Machine Learning &amp; Analytics</p>
-            </div>
-          </div>
-          <div class="about-card-body">
-            <div class="info-row"><span>Location</span><strong>Remote / On-site</strong></div>
-            <div class="info-row"><span>Focus</span><strong>ML &amp; Visualization</strong></div>
-            <div class="info-row"><span>Status</span><strong class="status-open">Open to internships</strong></div>
-          </div>
+          <h3>Quick Facts</h3>
+          <ul>
+            <li><strong>Location:</strong> Remote / Open to Relocation</li>
+            <li><strong>Focus:</strong> Machine Learning & Analytics</li>
+            <li><strong>Languages:</strong> Python, SQL, R</li>
+            <li><strong>Status:</strong> Open to internships</li>
+          </ul>
         </div>
       </div>
     </div>
   </section>
 
   <!-- Projects -->
-  <section id="projects" class="section section-alt">
+  <section class="section section-alt" id="projects">
     <div class="container">
       <p class="section-eyebrow">Projects</p>
-      <h2 class="section-title">Featured <span class="gradient-text">work</span></h2>
-      <div class="projects-grid" id="projectsGrid">
-        <!-- Project cards injected by script.js -->
+      <h2 class="section-title">Featured Work</h2>
+      <div class="projects-grid">
+        <article class="project-card">
+          <div class="project-icon">📉</div>
+          <h3>Churn Prediction</h3>
+          <p>
+            Built a machine learning pipeline to predict customer churn for a telecom dataset.
+            Achieved 87% accuracy using gradient boosting with feature engineering.
+          </p>
+          <div class="project-tags">
+            <span>Python</span><span>scikit-learn</span><span>XGBoost</span>
+          </div>
+          <a href="#" class="project-link">View Case Study →</a>
+        </article>
+
+        <article class="project-card">
+          <div class="project-icon">📈</div>
+          <h3>Sales Forecasting</h3>
+          <p>
+            Time-series forecasting of retail sales using SARIMA and Prophet models,
+            with seasonal decomposition and rolling-window validation.
+          </p>
+          <div class="project-tags">
+            <span>Pandas</span><span>Prophet</span><span>Statsmodels</span>
+          </div>
+          <a href="#" class="project-link">View Case Study →</a>
+        </article>
+
+        <article class="project-card">
+          <div class="project-icon">🧩</div>
+          <h3>Customer Segmentation</h3>
+          <p>
+            Applied K-Means clustering and PCA to segment customers by purchasing behavior,
+            enabling targeted marketing strategies.
+          </p>
+          <div class="project-tags">
+            <span>K-Means</span><span>PCA</span><span>Seaborn</span>
+          </div>
+          <a href="#" class="project-link">View Case Study →</a>
+        </article>
+
+        <article class="project-card">
+          <div class="project-icon">💬</div>
+          <h3>Sentiment Analysis</h3>
+          <p>
+            NLP pipeline using TF-IDF and logistic regression to classify product review
+            sentiment, with an interactive dashboard.
+          </p>
+          <div class="project-tags">
+            <span>NLP</span><span>TF-IDF</span><span>Plotly</span>
+          </div>
+          <a href="#" class="project-link">View Case Study →</a>
+        </article>
       </div>
     </div>
   </section>
 
   <!-- Skills -->
-  <section id="skills" class="section">
+  <section class="section" id="skills">
     <div class="container">
       <p class="section-eyebrow">Skills</p>
-      <h2 class="section-title">Tools &amp; <span class="gradient-text">technologies</span></h2>
-      <div class="skills-grid" id="skillsGrid">
-        <!-- Skill bars injected by script.js -->
+      <h2 class="section-title">Tools & Technologies</h2>
+      <div class="skills-grid">
+        <div class="skill-group">
+          <h3>Languages</h3>
+          <div class="skill-bars">
+            <div class="skill"><span>Python</span><div class="bar"><div class="fill" style="--w: 90%"></div></div></div>
+            <div class="skill"><span>SQL</span><div class="bar"><div class="fill" style="--w: 80%"></div></div></div>
+            <div class="skill"><span>R</span><div class="bar"><div class="fill" style="--w: 65%"></div></div></div>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3>Data & ML</h3>
+          <div class="skill-bars">
+            <div class="skill"><span>Pandas / NumPy</span><div class="bar"><div class="fill" style="--w: 90%"></div></div></div>
+            <div class="skill"><span>scikit-learn</span><div class="bar"><div class="fill" style="--w: 85%"></div></div></div>
+            <div class="skill"><span>TensorFlow</span><div class="bar"><div class="fill" style="--w: 60%"></div></div></div>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3>Visualization</h3>
+          <div class="skill-bars">
+            <div class="skill"><span>Matplotlib</span><div class="bar"><div class="fill" style="--w: 85%"></div></div></div>
+            <div class="skill"><span>Seaborn</span><div class="bar"><div class="fill" style="--w: 80%"></div></div></div>
+            <div class="skill"><span>Plotly</span><div class="bar"><div class="fill" style="--w: 70%"></div></div></div>
+          </div>
+        </div>
       </div>
     </div>
   </section>
 
   <!-- Contact -->
-  <section id="contact" class="section section-alt">
+  <section class="section section-alt" id="contact">
     <div class="container">
       <p class="section-eyebrow">Contact</p>
-      <h2 class="section-title">Let's <span class="gradient-text">connect</span></h2>
-      <p class="section-subtitle">Have a project in mind or want to collaborate? Drop me a message.</p>
+      <h2 class="section-title">Let's work together</h2>
+      <p class="contact-sub">Have a project, internship, or collaboration in mind? I'd love to hear from you.</p>
       <form class="contact-form" id="contactForm">
         <div class="form-row">
-          <div class="form-group">
-            <label for="name">Name</label>
-            <input type="text" id="name" name="name" placeholder="Your name" required />
-          </div>
-          <div class="form-group">
-            <label for="email">Email</label>
-            <input type="email" id="email" name="email" placeholder="you@example.com" required />
-          </div>
+          <input type="text" name="name" placeholder="Your Name" required />
+          <input type="email" name="email" placeholder="Your Email" required />
         </div>
-        <div class="form-group">
-          <label for="message">Message</label>
-          <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
-        </div>
+        <input type="text" name="subject" placeholder="Subject" />
+        <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
         <button type="submit" class="btn btn-primary">Send Message</button>
         <p class="form-status" id="formStatus" role="status"></p>
       </form>
@@ -165,12 +227,12 @@
 
   <!-- Footer -->
   <footer class="footer">
-    <div class="container footer-content">
+    <div class="container footer-inner">
       <p>© <span id="year"></span> Data Science Student. Built with ❤️ and data.</p>
-      <div class="footer-links">
-        <a href="#home">Home</a>
-        <a href="#projects">Projects</a>
-        <a href="#contact">Contact</a>
+      <div class="socials">
+        <a href="#" aria-label="GitHub">GitHub</a>
+        <a href="#" aria-label="LinkedIn">LinkedIn</a>
+        <a href="#" aria-label="Kaggle">Kaggle</a>
       </div>
     </div>
   </footer>
